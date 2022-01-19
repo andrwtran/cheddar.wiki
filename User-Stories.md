@@ -20,7 +20,7 @@ Acceptance Criteria
 * A separate page with a table of all of user's transactions.
 * Edits can be made to a transaction by typing in the appropriate field of the transactions table.
 * A button on transactions page to delete a transaction.
-* Validation that payee is not an empty string, that the amount is the right size number, and that the date is a proper date in the future. 
+* Validation that payee is not an empty string, that the amount is a right size number, and that the date is a proper date in the future. 
 
 ## Categories
 
@@ -42,6 +42,7 @@ Acceptance Criteria
 * A button in the main panel to create a new budget with a pop-up form that walks the user through each field.
 * A button in the main panel to edit a budget with a pop-up form to change the name, amount, or category.
 * A button in the main panel to delete a budget.
+* Validation that budget name is not null and budget amount is a right size number.
 * A pie chart in the main panel of the progress of the total budget.
 * A bar chart in the main panel for the progress of each category budget.
 * A bar chart in the main panel of monthly spending for the last 6 months.
