@@ -1,6 +1,6 @@
 Welcome to the Cheddar wiki!
 
-"The early bird gets the worm, but the second mouse gets the cheese."
+"Cheese rules everything around me."
 
 A budgeting app inspired by Mint/Simplifi.
 
