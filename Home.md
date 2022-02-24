@@ -1,8 +1,8 @@
 Welcome to the Cheddar wiki!
 
-"Cheese rules everything around me."
+"The early bird gets the worm but the second mouse gets the cheese."
 
-A budgeting app inspired by Mint/Simplifi.
+A budgeting app inspired by Mint/Simplifi. 
 
 * [MVP Features List](https://github.com/andrwtran/cheddar/wiki/MVP)
 * [User Stories](https://github.com/andrwtran/cheddar/wiki/User-Stories)
